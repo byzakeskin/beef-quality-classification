@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Sanal ortam
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Gizli dosyalar
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# Sistem dosyaları
+Thumbs.db
+desktop.ini
+.DS_Store
