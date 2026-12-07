@@ -1,0 +1,4 @@
+model,en_iyi_parametreler,makro_f1_ort,makro_f1_std
+SVM,"{'model__C': 1, 'model__gamma': 'scale'}",0.9036,0.0613
+Random Forest,"{'model__max_depth': None, 'model__min_samples_leaf': 5, 'model__n_estimators': 100}",0.8933,0.0633
+KNN,"{'model__n_neighbors': 5, 'model__weights': 'uniform'}",0.8941,0.0718

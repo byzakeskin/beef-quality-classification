@@ -58,6 +58,11 @@ python -m venv .venv
 .venv\Scripts\activate
 pip install -r requirements.txt
 ```
+Tüm sonuçları yeniden üretmek için:
+
+```bash
+python src/train.py
+```
 
 ## Sonuçlar
 
@@ -77,7 +82,7 @@ Blok tabanlı 5 katlı çapraz doğrulama, `GridSearchCV` ile seçilen en iyi pa
 
 ### Bulgular
 
-- **En zor sınıf "Kabul edilebilir".** İki komşu sınıf arasında kaldığı için en çok karışan sınıf oldu. Hatalar çoğunlukla "Bozuk" yönündedir; bu, gıda güvenliği açısından ihtiyatlı taraftır.
+- **En zor sınıf "Kabul edilebilir".** İki komşu sınıf arasında kaldığı için en çok karışan sınıf. Hatalar çoğunlukla "Bozuk" yönündedir; bu, gıda güvenliği açısından ihtiyatlı taraftır.
 - **Bozuk eti kaçırma oranı düşük.** Bozuk etin "Kabul edilebilir" sanılma oranı SVM'de %4,9, Random Forest'ta %4,3, KNN'de %2,3'tür. Taze et hiçbir modelde "Bozuk" olarak tahmin edilmemiştir (SVM'de ısınma sonrası ilk dakikalardaki %1,3 hariç).
 - **Hatalar komşu sınıflar arasında.** Bozulma kademeli bir süreç olduğundan sınıf sınırlarına yakın ölçümler karışmaktadır.
 
