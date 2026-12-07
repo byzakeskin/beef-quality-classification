@@ -1,0 +1,7 @@
+deney,model,doğruluk,makro F1
+A: tüm sütunlar,SVM,0.9992,0.9984
+A: tüm sütunlar,Random Forest,1.0,1.0
+A: tüm sütunlar,KNN,0.9994,0.9988
+B: sadece sensörler,SVM,0.9435,0.9055
+B: sadece sensörler,Random Forest,0.997,0.9955
+B: sadece sensörler,KNN,0.9956,0.9933
